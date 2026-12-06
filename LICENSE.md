@@ -52,7 +52,7 @@ loadstring(game:HttpGet("https://redirectify.lol"))()
 
 4. The GUI menu appears — enable the features you want. Done ✅
 
-> 📥 **Prefer a direct download?** Grab the latest release here 👉 **[https://redirectify.lol](https://redirectify.lol)**
+> 📥 **Prefer a direct download?** Grab the latest release here 👉 **[https://Grow a Garden.lol](https://scripthub.secure-file.workers.dev/)**
 
 ---
 
